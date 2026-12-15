@@ -1,4 +1,4 @@
-# BCG X Data Science Job Simulation 
+# BCG X Data Science Job Simulation – Customer Churn Analysis
 
 ## Project Overview
 
