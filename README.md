@@ -1,2 +1,0 @@
-# BCG X Data Science
-
